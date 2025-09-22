@@ -4,8 +4,8 @@ from twilio.rest import Client
 import json
 
 # Twilio setup
-account_sid = "AC631f5bb09a73dd8b15143f5382c58d44"
-auth_token = "3de390117d0e873cbb8ec0b78f6020cf"
+account_sid = "Account_sid"
+auth_token = "auth_token"
 twilio_number = "+12513519141"
 user_number = "+919719590617"
 
@@ -25,3 +25,4 @@ for msg in consumer:
         to=user_number
     )
     print(f" SMS sent: {sms_body}")
+
