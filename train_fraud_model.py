@@ -18,4 +18,4 @@ model.fit(X_train, y_train)
 print("✅ Model Accuracy:", model.score(X_test, y_test))
 
 joblib.dump(model, "fraud_model.pkl")
-#viveek kumar bamauli
+#viveek kumar
